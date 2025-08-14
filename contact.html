@@ -1,0 +1,56 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Thông tin liên hệ </title>
+     <link rel="stylesheet" href="./style-contact.css">
+ </head>
+ <body>
+     <header>
+         <div class="logo">🤖TechGenius🤖</div>
+         <a href="https://byvn.net/7tvZ"><button class="button"> Our company location is here. </button></a>
+     </header>
+     <main>
+        <nav id="nav">
+             <a href="http://127.0.0.1:5500/index.html" class="nav-link">Home page</a>
+             <a href="http://127.0.0.1:5500/about.html" class="nav-link">Introduce</a>
+             <a href="http://127.0.0.1:5500/services.html" class="nav-link">Service</a>
+             <a href="http://127.0.0.1:5500/contact.html" class="nav-link">Contact</a>
+         </nav> 
+     </form>
+        <div class="container">
+        <div class="left-column">
+            <h2>Thông tin liên hệ</h2>
+            <p><strong>Địa chỉ:</strong>TechGenius văn khê,p,la khê,hà đông,hà nội</p>
+            <p><strong>Email:</strong> Techgenius@gmail.com</p>
+            <p><strong>Điện thoại:</strong> 093 333 333</p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.503847994934!2d106.70042331411644!3d10.776889992322501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f40b4c2f8e9%3A0x2a9a6506f6d3d6f3!2zMTIzIMSQLiBBQkMsIFF14buRYyAxLCBUUC5IQ00!5e0!3m2!1svi!2s!4v1691999999999" 
+                width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+        <div class="right-column">
+            <h2>Form Liên Hệ</h2>
+            <div id="contactForm" >
+                <label>Họ và Tên:</label>
+                <input type="text" id="name" name="name" required>
+                <div class="error-message" id="nameError"></div>
+                <label>Email:</label>
+                <input type="email" id="email" name="email" required>
+                <div class="error-message" id="emailError"></div>
+                <label>Chủ đề:</label>
+                <input type="text" id="subject" name="subject" required>
+                <div class="error-message" id="subjectError"></div>
+                <label>Nội dung tin nhắn:</label>
+                <textarea id="message" name="message" required></textarea>
+                <div class="error-message" id="messageError"></div>
+                <button type="submit">Gửi Tin Nhắn</button>
+             </div>
+              <script src="./JavaScript.js"></script>
+     </main>
+     <footer>
+          <p> © Copyright 2025 company TechGenius.   All rights reserved.</p>
+     </footer>
+ </body>
+ </html>
